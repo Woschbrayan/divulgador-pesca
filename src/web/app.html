@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR" translate="no">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="google" content="notranslate" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Wosch Radar de Pescaria</title>
+    <meta name="theme-color" content="#0866ff" />
+    <link rel="icon" href="icone.png" />
+    <link rel="apple-touch-icon" href="app-192.png" />
+    <link rel="manifest" href="app.webmanifest" crossorigin="use-credentials" />
+    <meta name="apple-mobile-web-app-title" content="Radar" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="stylesheet" href="app.css" />
+    <link rel="modulepreload" href="app.js" />
+    <link rel="modulepreload" href="base.js" />
+    <link rel="modulepreload" href="estado.js" />
+    <link rel="modulepreload" href="telas.js" />
+    <link rel="modulepreload" href="pecas.js" />
+    <link rel="modulepreload" href="ofertas.js" />
+    <link rel="modulepreload" href="historico.js" />
+    <link rel="modulepreload" href="numeros.js" />
+    <link rel="modulepreload" href="relatorios.js" />
+    <link rel="modulepreload" href="separar.js" />
+    <link rel="modulepreload" href="tela-ajustes.js" />
+    <link rel="modulepreload" href="tela-inicio.js" />
+    <link rel="modulepreload" href="tela-ofertas.js" />
+    <link rel="modulepreload" href="tela-pesquisar.js" />
+    <link rel="modulepreload" href="tela-relatorios.js" />
+    <link rel="modulepreload" href="tela-whatsapp.js" />
+  </head>
+  <body>
+    <div id="queda" role="status" hidden>O painel não está respondendo. O que aparece aqui pode estar desatualizado.</div>
+    <div class="app">
+      <aside>
+        <a class="marca" href="#inicio"
+          ><img src="w.png" alt="" /><span><b>Wosch</b> Radar</span></a
+        ><span class="olho">Seu espaço de trabalho</span>
+        <nav id="nav" aria-label="Painel"></nav>
+        <div class="pe">
+          <b>Radar de Pescaria</b><span class="leve">Painel de afiliado</span><br /><button id="sair">Sair</button>
+        </div>
+      </aside>
+      <main id="tela" tabindex="-1"><div class="roda" role="status" aria-label="Carregando"></div></main>
+    </div>
+    <dialog id="janela"></dialog>
+    <div id="aviso" role="status"></div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

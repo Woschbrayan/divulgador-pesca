@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR" translate="no">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="google" content="notranslate" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Entrar | Wosch Radar de Pescaria</title>
+    <meta name="theme-color" content="#0866ff" />
+    <link rel="icon" href="icone.png" />
+    <link rel="apple-touch-icon" href="app-192.png" />
+    <link rel="manifest" href="app.webmanifest" crossorigin="use-credentials" />
+    <meta name="apple-mobile-web-app-title" content="Radar" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body class="entrada">
+    <section class="vitrine" aria-hidden="true">
+      <p class="frase">Preços, ofertas e resultados num lugar só.</p>
+      <div class="amostra">
+        <div class="linha"><i></i><i></i></div>
+        <div class="linha"><i></i><i></i></div>
+        <div class="linha"><i></i><i></i></div>
+        <div class="colunas"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <p class="pe-v">Uma ferramenta da Wosch Software</p>
+    </section>
+    <form method="post" id="f" class="cartao">
+      <span class="marca"
+        ><img src="w.png" alt="" /><span><b>Wosch</b> Radar</span></span
+      >
+      <h1>Entre no seu painel</h1>
+      <p>Use o e-mail e a senha do Radar.</p>
+      <label>E-mail<input name="email" type="email" autocomplete="username" required autofocus /></label
+      ><label>Senha<input name="senha" type="password" autocomplete="current-password" required /></label>
+      <label class="ver"><input type="checkbox" id="ver" /> Mostrar senha</label>
+      <button class="b">Entrar</button>
+      <p id="m" class="msg er" role="alert"></p>
+    </form>
+    <script src="entrar.js"></script>
+  </body>
+</html>
