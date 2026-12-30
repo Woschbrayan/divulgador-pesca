@@ -70,7 +70,7 @@ const painel = criarPainel(cfg, db, agente, agenteFalso),
 const perfil = mkdtempSync(join(tmpdir(), 'radar-tela-'));
 const p = spawn(
   chrome,
-  ['--headless=new', '--remote-debugging-port=0', '--no-first-run', `--user-data-dir=${perfil}`, 'about:blank'],
+  ['--headless=new', '--hide-scrollbars', '--remote-debugging-port=0', '--no-first-run', `--user-data-dir=${perfil}`, 'about:blank'],
   {
     stdio: ['ignore', 'ignore', 'pipe'],
   },
@@ -551,6 +551,10 @@ try {
 } finally {
   p.kill();
   await new Promise(ok => (p.exitCode !== null || p.signalCode ? ok() : p.once('exit', ok)));
-  rmSync(perfil, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });
+  try {
+    rmSync(perfil, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });
+  } catch {
+    // no Linux o Chrome ainda pode estar gravando; a pasta temporária não muda o resultado
+  }
   process.exit(falhou ? 1 : 0);
 }
